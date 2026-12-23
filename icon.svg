@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#e8ede6"/>
+  <!-- cone -->
+  <path d="M256 468 L188 300 L324 300 Z" fill="#c98a3a"/>
+  <path d="M256 468 L188 300 L324 300 Z" fill="none" stroke="#a66f27" stroke-width="10" stroke-linejoin="round"/>
+  <!-- scoops -->
+  <circle cx="214" cy="248" r="66" fill="#e4531d"/>
+  <circle cx="300" cy="248" r="66" fill="#f0a030"/>
+  <circle cx="256" cy="188" r="70" fill="#ffffff" stroke="#d2d9ce" stroke-width="6"/>
+  <!-- green marker accents -->
+  <circle cx="256" cy="110" r="16" fill="#2f7d4e"/>
+</svg>
